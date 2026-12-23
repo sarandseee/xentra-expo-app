@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Xentra People",
+    "slug": "xentra-people",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "xentra-people",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.xentra.people.expo" },
+    "android": { "package": "com.xentra.people.expo" },
+    "plugins": [
+      "expo-font",
+      ["expo-image-picker", {
+        "photosPermission": "Choose a profile photo or attendance selfie.",
+        "cameraPermission": "Take a selfie for your attendance preview.",
+        "microphonePermission": false
+      }],
+      ["expo-location", { "locationWhenInUsePermission": "Show your current location in the attendance preview." }]
+    ]
+  }
+}
